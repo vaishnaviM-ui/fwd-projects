@@ -1,0 +1,89 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Passport Application Form</title>
+    <link rel="stylesheet" href="passport.css">
+</head>
+
+<body>
+
+<div class="form-container">
+    <h1>Passport Application Form</h1>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label>Full Name</label><br>
+            <input type="text" placeholder="Enter your full name"><br><br>
+
+            <label>Date of Birth</label><br>
+            <input type="text" placeholder="dd-mm-yyyy"><br><br>
+
+            <label>Gender</label><br>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+            <br><br>
+
+            <label>Marital Status</label><br>
+            <select>
+                <option>Select</option>
+                <option>Single</option>
+                <option>Married</option>
+                <option>Divorced</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Contact Details</legend>
+
+            <label>Email</label><br>
+            <input type="email"><br><br>
+
+            <label>Mobile Number</label><br>
+            <input type="text"><br><br>
+
+            <label>Address</label><br>
+            <textarea rows="4"></textarea>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Passport Details</legend>
+
+            <label>Type of Application</label><br>
+            <input type="radio" name="app"> New Passport
+            <input type="radio" name="app"> Reissue
+            <br><br>
+
+            <label>Passport Booklet Type</label><br>
+            <input type="checkbox"> 36 Pages
+            <input type="checkbox"> 60 Pages
+            <br><br>
+
+            <label>Upload Proof</label><br>
+            <input type="file">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Declaration</legend>
+            <input type="checkbox"> I declare that the above information is true.
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Clear</button>
+
+    </form>
+</div>
+
+</body>
+</html>

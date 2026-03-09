@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media Query Width Example</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 20px;
+}
+
+.box {
+  background-color: rgb(240, 56, 56);
+  color: rgb(255, 255, 255);
+  padding: 40px;
+  text-align: center;
+  font-size: 24px;
+  border-radius: 10px;
+  transition: all 0.4s ease;
+  border-color: black;
+}
+@media screen {
+    h2{
+     color: rgb(16, 87, 16);
+    }
+}
+@media print {
+    h2{
+     color: rgb(106, 43, 184);
+    }
+}
+@media (min-width:350px) and (min-height:300px ) {
+  .box{
+    background-color: rgb(43, 218, 43);
+    
+  }
+}
+@media (min-width:701px){
+    .box{
+        background-color: rgb(243, 18, 108);
+    }
+}
+@media (orientation: portrait ) {
+    .box{
+        background-color: orange;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h2>Media Query Width Features</h2>
+<p>Resize the browser window to see the background color change.</p>
+
+<div class="box">
+  Resize the screen<br>
+  Color changes using media queries
+</div>
+
+</body>
+</html>

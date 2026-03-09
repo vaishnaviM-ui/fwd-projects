@@ -1,0 +1,55 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Interest Calculator</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 60px;
+            background-color: rgb(245, 164, 64);
+        }
+        input {
+            padding: 8px;
+            margin: 8px;
+            width: 200px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: aqua;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+            color: rgb(128, 247, 10);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Simple Interest Calculator</h1>
+
+    <input type="number" id="principal" placeholder="Enter Principal"><br>
+    <input type="number" id="rate" placeholder="Enter Rate (%)"><br>
+    <input type="number" id="time" placeholder="Enter Time (years)"><br>
+     
+    <button onclick="showInterest()">Calculate</button>
+
+    <p id="result"></p>
+
+    <script>
+function showInterest(){
+
+      let principal=document.getElementById("principal").value;
+      let rate=document.getElementById("rate").value;
+      let time=document.getElementById("time").value;
+
+            let result= (principal * time* rate ) / 100;
+           document.getElementById("result").textContent= "Result = " + result;
+        }
+         </script>
+
+</body>
+</html>

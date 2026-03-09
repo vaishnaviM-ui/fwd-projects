@@ -1,0 +1,186 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Animations</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+</head>
+<style>
+    body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #6a84f7, #ed9bce, #9f58e7);
+    text-align: center;
+    }
+    .main{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 200px;
+    }
+     
+    h1{
+        transition: all 0.3s ease;
+    }
+    h1:hover{
+        color:#3555e3;
+        
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 2em;
+        transform: translate(-5px);
+    }
+    .card{
+        width: 260px;
+        background: linear-gradient(to right, #e66d2c, #15e84d);
+        border-radius: 25px;
+        padding: 20px;
+        border: 5px solid #4be945;
+        transition: all 0.5-s ease;
+    }
+    .card:hover{
+        transform: translate(-5px,-5px);
+    }
+    
+    button{
+        padding: 10px;
+        background-color: rgb(15, 186, 186);
+        color: aliceblue;
+        font-weight: bold;
+        transition: background-color 0.3s ease ;
+    }
+    button:hover{
+        background-color: #094ce9;
+        border-radius: 25px;
+        color: #ff4545;
+    }
+    .reset
+    {
+        transition: all 0.3s ease;
+        
+    }
+    .reset:hover{
+  transform: translate(-5px,-5px);
+  box-shadow: 5px 5px 10px yellowgreen;
+    }
+
+    .slide-card{
+        animation: slideIn 3s infinite;
+    }
+
+    @keyframes slideIn {
+        from {transform: translateX(0px);
+        opacity:0}
+         
+          to {transform: translateX(100px);
+        opacity:1}
+    }
+    h2:hover{
+        transform: scale(0.95);
+    }
+    
+.bounce-card{
+    animation: Bounce 3s ease infinite  ;
+}
+@keyframes Bounce {
+    0%{
+        transform: translateY(-2px); 
+    }
+    50%{
+        transform: translateY(-20px); 
+    }
+    100%{
+        transform: translateY(90px); 
+    }
+
+
+}
+
+.rotate-card{
+    animation: rotate 3s ease infinite;
+}
+@keyframes rotate{
+    0%{transform: rotate(0deg); }
+    50%{ transform: rotate(180deg);}
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.Fade-card{
+        animation: fade 2s ease infinite;
+    }      
+
+    
+    @keyframes fade{
+        0% {opacity:1;}
+        50% {opacity:0.5;}
+        100% {opacity:1;}
+    }
+
+.pulse-card{
+    animation: pulse 1s ease infinite;
+}
+@keyframes pulse{
+     0%{transform: scale(1); }
+    50%{ transform: scale(1.2);}
+}
+
+
+.loader{
+    height: 50px;
+    width:50px ;
+    border-radius: 50%;
+    border: 5px solid rgb(240, 29, 152);
+    margin-left: auto; 
+    border-top: 8px solid rgb(193, 225, 147);
+    animation-name: spinner;
+    animation-duration: 0.5s;
+    animation-iteration-count: infinite ;
+    animation-timing-function: ease;
+}
+@keyframes spinner{
+     0%{transform: rotate(0deg); }
+    100%{ transform: rotate(360deg);}
+}
+</style>
+<body>
+<h1>
+    Animation Examples
+</h1>
+<div class="main">
+    <div class = "card slide-card" >
+        <h2>Sliding card</h2>
+        <button>Click Me 😎💖</button>
+    </div>
+
+     <div class = "card bounce-card">
+        <h2>Bounce card</h2>
+        <button>Click Me 😎💚</button>
+    </div>
+
+    <div class = "card rotate-card">
+        <h2>Rotate card</h2>
+        <button>Click Me 😎💜</button>
+    </div>
+
+    <div class = "card Fade-card">
+        <h2>Fade card</h2>
+        <button>Click Me 😎💜</button>
+    </div>
+
+    <div class = "card pulse-card">
+        <h2>Pulse card</h2>
+        <button>Click Me 😎💜</button>
+    </div>
+
+    <div class = "card">
+        <div class="loader">  </div>
+        <h2>Loader card</h2>
+        <button>Click Me 😎💜</button>
+    </div>
+</div>
+<br>
+<button class="reset"> Reset Animation</button>
+</body>
+</html>
